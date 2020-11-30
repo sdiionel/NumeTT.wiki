@@ -28,7 +28,7 @@
 * Caterina
 * Cătălina
 * Cecilia
-* Cezara
+* Cezara - Eliminat
 * Cipriana
 * Carla
 * Claudia
@@ -123,10 +123,10 @@
 * Tatiana
 * Teodora
 * Tiberia
-* Tincuta
+* Tincuta - Eliminat
 * Tudora
 * Valentina
-* Vanesa
+* Vanesa - Vanesa
 * Vasilica
 * Veronica
 * Victoria
@@ -146,7 +146,7 @@
 * Alin
 * Andrei
 * Anghel
-* Anton
+* Anton - Eliminat
 * Aurel
 * Avram
 * Axinte
@@ -169,7 +169,7 @@
 * Corneliu
 * Cosmin
 * Costică
-* Crin
+* Crin - Eliminat
 * Cristian
 * Cristofor
 * Dacian
@@ -178,7 +178,7 @@
 * Darius
 * Denis
 * Dinu
-* Dominic
+* Dominic - Eliminat
 * Dorel
 * Dorian
 * Doru
@@ -280,3 +280,8 @@
 * Loredana
 * Ariana
 * Paul
+* Alina
+* Octavian
+* Anastasia
+* David
+* Alecsia
