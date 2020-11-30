@@ -1,3 +1,9 @@
 Nume Eliminate
 * Emilia
 * Serban
+* Cezara
+* Vanesa
+* Tincuţa
+* Anton
+* Crin
+* Dominic
