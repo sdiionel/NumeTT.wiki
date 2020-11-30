@@ -1,0 +1,3 @@
+Nume Eliminate
+* Emilia
+* Serban
