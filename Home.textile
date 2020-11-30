@@ -49,7 +49,7 @@
 * Elena
 * Eliza
 * Elodia
-* Emilia
+* Emilia - Eliminat
 * Emanuela
 * Erica
 * Eugenia
@@ -265,7 +265,7 @@
 * Simon
 * Sorin
 * Stancu
-* Şerban
+* Şerban - Eliminat
 * Ştefan
 * Teodor
 * Tiberiu
