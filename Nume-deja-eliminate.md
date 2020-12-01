@@ -1,9 +1,9 @@
 Nume Eliminate
-* Emilia
-* Serban
-* Cezara
-* Vanesa
-* Tincuţa
-* Anton
-* Crin
-* Dominic
+* Emilia      Teodor
+* Serban      Emanuel
+* Cezara      Doru
+* Vanesa      Eric
+* Tincuţa     Tiberia
+* Anton       Julia
+* Crin        Rebeca
+* Dominic     Sorina
