@@ -1,9 +1,10 @@
 Nume Eliminate
+  FETE--------BAIETI
 * Emilia------Teodor
-* Serban------Emanuel
+* Tiberia-----Emanuel
 * Cezara------Doru
 * Vanesa------Eric
-* Tincuţa-----Tiberia
-* Anton-------Julia
-* Crin--------Rebeca
-* Dominic-----Sorina
+* Tincuţa-----Serban
+* Julia-------Anton
+* Rebeca------Crin
+* Sorina------Dominic
