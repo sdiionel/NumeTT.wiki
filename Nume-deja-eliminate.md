@@ -8,3 +8,7 @@ Nume Eliminate
 * Julia-------Anton
 * Rebeca------Crin
 * Sorina------Dominic
+* REBECA------Viorel
+* LOREDANA----Voicu
+* NADIA-------David
+* Ioana-------Stancu
