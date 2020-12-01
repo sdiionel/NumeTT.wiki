@@ -1,5 +1,5 @@
 Nume Eliminate
-  FETE--------BAIETI
+ *  FETE--------BAIETI
 * Emilia------Teodor
 * Tiberia-----Emanuel
 * Cezara------Doru
