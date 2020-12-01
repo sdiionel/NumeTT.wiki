@@ -12,3 +12,7 @@ Nume Eliminate
 * LOREDANA----Voicu
 * NADIA-------David
 * Ioana-------Stancu
+* Olga--------Oliviu
+* Alice-------Paul
+* Flavia------Gheorghe
+* Carina------Robert
